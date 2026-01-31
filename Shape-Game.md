@@ -1,5 +1,3 @@
-# Shape Game
-
 **Purpose:** Identify countries by their geographic shape/borders displayed on a map.
 
 **Rules & Behavior:**

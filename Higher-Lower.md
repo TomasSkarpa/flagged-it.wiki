@@ -1,5 +1,3 @@
-# Higher Lower
-
 **Purpose:** Guess whether the next country has a higher or lower value (population or area) than the current country.
 
 **Rules & Behavior:**

@@ -1,5 +1,3 @@
-# Worldle
-
 **Purpose:** Guess the mystery country using unlimited guesses with feedback hints about continent, population, and area.
 
 **Rules & Behavior:**

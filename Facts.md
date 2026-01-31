@@ -1,5 +1,3 @@
-# Facts
-
 **Purpose:** Guess countries based on interesting facts about them.
 
 **Rules & Behavior:**

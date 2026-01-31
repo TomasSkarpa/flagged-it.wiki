@@ -1,5 +1,3 @@
-# Hangman
-
 **Purpose:** Guess country names letter by letter before running out of wrong guesses.
 
 **Rules & Behavior:**

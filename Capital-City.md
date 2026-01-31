@@ -1,5 +1,3 @@
-# Capital City
-
 **Purpose:** Identify capital cities when given a country name and flag.
 
 **Rules & Behavior:**

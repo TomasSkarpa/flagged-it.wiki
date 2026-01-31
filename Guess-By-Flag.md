@@ -1,5 +1,3 @@
-# Guess By Flag
-
 **Purpose:** Identify countries by their flags through multiple choice or text input.
 
 **Rules & Behavior:**
