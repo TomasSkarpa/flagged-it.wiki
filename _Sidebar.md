@@ -8,4 +8,3 @@
 - [[Hangman]]
 - [[Worldle]]
 - [[Facts]]
-- [[List]]

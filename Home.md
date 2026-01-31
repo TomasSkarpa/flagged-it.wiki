@@ -9,6 +9,5 @@ Welcome to the flagged-it wiki!
 - [[Hangman]] - Guess country names letter by letter
 - [[Worldle]] - Guess the mystery country with unlimited hints
 - [[Facts]] - Guess countries from interesting facts
-- [[List]] - Order countries by population, area, or name
 
 Use the sidebar to navigate to detailed documentation for each game.
