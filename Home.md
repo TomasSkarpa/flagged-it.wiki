@@ -1,6 +1,10 @@
 Welcome to the flagged-it wiki!
 
-## Available Games
+This wiki documents the various game modes and features of flagged-it, a geography learning platform. Here you'll find detailed information about how each game mode works, its rules, mechanics, and behavior.
+
+**Note:** Not all documented game modes may be available to play in production or demo environments. This wiki serves as comprehensive documentation for both implemented and planned features.
+
+## Game Modes
 
 - [[Guess By Flag]] - Identify countries by their flags
 - [[Shape Game]] - Identify countries by their geographic shape
@@ -10,4 +14,4 @@ Welcome to the flagged-it wiki!
 - [[Worldle]] - Guess the mystery country with unlimited hints
 - [[Facts]] - Guess countries from interesting facts
 
-Use the sidebar to navigate to detailed documentation for each game.
+Use the sidebar to navigate to detailed documentation for each game mode.
