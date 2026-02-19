@@ -1,13 +1,12 @@
 **Purpose:** Identify countries by their flags through multiple choice.
 
 **Rules & Behavior:**
-
-* Game consists of 10 rounds
+* Game consists of a variable number of rounds, specified by the `roundCount` parameter during game start
 * Each round shows a flag and asks you to identify the country from 4 multiple-choice options
 * Countries are never repeated within a single game session
 * Options are shuffled randomly each round
 * Score increases by 1 for each correct answer
-* Game ends after 10 rounds regardless of score
+* Game ends after the specified number of rounds, regardless of score
 * Supports region filtering (World, or specific region)
 * Country names are automatically translated based on the locale provided during game start
 * If no countries are available for the selected region, game cannot start
@@ -16,3 +15,6 @@
 * Locale is used to translate country names during game
 * Validation is performed on API requests to ensure correct data format
 * Errors are handled and returned as JSON responses with relevant error messages
+* Game state is reset when a new game is started
+* A new round is started after each guess, until the game is complete
+* The game checks for completion after each round and ends the game when the specified number of rounds is reached

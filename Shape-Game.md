@@ -1,13 +1,13 @@
 **Purpose:** Identify countries by their geographic shape/borders displayed on a map.
 
 **Rules & Behavior:**
-* Game consists of a maximum of 10 rounds
+* Game consists of a maximum of n rounds, where n is specified during game initialization
 * Each round displays a country's shape (GeoJSON) without labels
 * Player guesses the country name via text input
 * Server validates guesses by matching against country names (supports multiple name formats)
 * Countries are randomly selected from available pool based on region and geo data availability
 * Score increases by 1 for each correct answer
-* Game ends after 10 rounds or when all countries in the region have been used
+* Game ends after n rounds or when all countries in the region have been used
 * Supports region filtering (World, Africa, Americas, Asia, Europe, Oceania)
 * Only countries with available GeoJSON data are included
 * If a guess doesn't match any country, an error is returned but the round continues
@@ -15,4 +15,8 @@
 * Country names are not translated based on locale in the game logic, but locale is sent in API requests
 * New game session is created with a unique session ID
 * Session data is stored in memory with a mutex for synchronization
-* API endpoints are available for starting a game, getting a question, submitting an answer, and getting the score.
+* API endpoints are available for starting a game, getting a question, submitting an answer, and getting the score
+* Locale defaults to English if not provided
+* Game session data includes region, score, total rounds, and used countries
+* Server-side validation checks for game completion and correct answers
+* Error handling includes cases for no countries available, game completion, and invalid guesses

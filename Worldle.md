@@ -1,21 +1,24 @@
-**Purpose:** Guess the mystery country using unlimited guesses with feedback hints about continent, population, and area.
+**Purpose:** Guess the mystery country using a limited number of guesses with feedback hints about continent, population, and area.
 
 **Rules & Behavior:**
-- A random country is selected as the target.
-- Player makes guesses by typing country names.
-- Each guess provides feedback:
-  - Continent/Region: Shows if the guessed country is in the same region as the target.
-  - Population: Shows if the target has higher/lower population, with proximity indicators (very_close, close, somewhat_close, far).
-  - Area: Shows if the target has higher/lower area, with proximity indicators.
-- Proximity is calculated as percentage difference: 
-  - ≤10% = very_close, 
-  - ≤25% = close, 
-  - ≤50% = somewhat_close, 
-  - >50% = far.
-- Country matching supports locale-aware name matching (common name, official name, translated names, CCA2, CCA3).
-- If a guess doesn't match any country, an error is returned.
-- Correct answer is only revealed when you guess correctly.
-- Game ends immediately upon correct guess.
-- No score or round limit - pure puzzle solving.
-- Locale is used for country name matching and defaults to English if not provided.
-- API requests require a valid session ID and locale for correct functionality.
+* A random country is selected as the target.
+* The game starts with a specified number of rounds, defaulting to 5 if not provided.
+* Player makes guesses by typing country names.
+* Each guess provides feedback:
+  * Continent/Region: Shows if the guessed country is in the same region as the target.
+  * Population: Shows if the target has higher/lower population, with proximity indicators (very_close, close, somewhat_close, far).
+  * Area: Shows if the target has higher/lower area, with proximity indicators.
+* Proximity is calculated as percentage difference: 
+  * ≤10% = very_close, 
+  * ≤25% = close, 
+  * ≤50% = somewhat_close, 
+  * >50% = far.
+* Country matching supports locale-aware name matching (common name, official name, translated names, CCA2, CCA3).
+* If a guess doesn't match any country, an error is returned.
+* Correct answer is only revealed when you guess correctly or when the game ends.
+* Game ends immediately upon correct guess or when the round limit is reached.
+* Locale is used for country name matching and defaults to English if not provided.
+* API requests require a valid session ID and locale for correct functionality.
+* The game can be reset to start a new game.
+* The number of guesses made is tracked and returned with each guess response.
+* The game state can be retrieved at any time using the session ID.

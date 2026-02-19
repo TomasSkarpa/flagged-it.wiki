@@ -1,7 +1,7 @@
 **Purpose:** Guess countries based on interesting facts about them.
 
 **Rules & Behavior:**
-* The game consists of a fixed number of rounds, set by the `maxRounds` variable (default is 5).
+* The game consists of a fixed number of rounds, set by the `roundCount` variable.
 * Each round selects a random country that has facts available.
 * Facts are displayed one at a time (randomly selected from available facts for that country).
 * Player has 3 tries per round to guess the correct country.
@@ -13,7 +13,7 @@
 * If you run out of tries, the correct answer is revealed and the round ends.
 * Only countries with facts data are included in the game.
 * Country matching supports multiple name formats (common, official, codes, translations).
-* The game ends when the total number of rounds reaches the maximum set by the `maxRounds` variable.
+* The game ends when the total number of rounds reaches the maximum set by the `roundCount` variable.
 * Facts are never repeated within the same round.
 * The game state can be reset.
 * The game logic instance can be created with a custom maximum number of rounds.
@@ -26,5 +26,8 @@
 * The game has a current country that is the target of the player's guess.
 * The game has a used facts map that keeps track of the facts that have been displayed to the player.
 * Empty guesses are not allowed and return an error.
-* Guesses are case-sensitive and trimmed for whitespace.
+* Guesses are trimmed for whitespace.
 * A country's existence is validated on each guess, and invalid countries return an error.
+* The game uses a session-based system to manage game state.
+* The game can be started with a specified locale and round count.
+* The game can be controlled through API endpoints for starting, guessing, skipping, and getting the next round.
