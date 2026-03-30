@@ -22,5 +22,5 @@
 * The `NewRound` method starts a new round, selecting a random country name and resetting the game state.
 * The `NewLogic` method creates a new hangman game logic instance, with a specified list of countries and a maximum number of rounds.
 * The game validates user input, checking for already guessed letters and invalid guesses.
-* The game handles errors, such as no countries available or game completion.
+* The game handles errors, such as no countries available (`ErrNoCountriesAvailable`) or game completion (`ErrGameComplete`).
 * The game maintains a state, including the current word, guessed word, guessed letters, wrong guesses, score, and total rounds.

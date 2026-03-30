@@ -1,9 +1,9 @@
 **Purpose:** Guess the mystery country using a limited number of guesses with feedback hints about continent, population, and area.
 
 **Rules & Behavior:**
-* A random country is selected as the target.
+* A random country is selected as the target from the list of available countries.
 * The game starts with a specified number of rounds, defaulting to 5 if not provided.
-* Player makes guesses by typing country names.
+* Player makes guesses by typing country names, which are validated on the server-side.
 * Each guess provides feedback:
   * Continent/Region: Shows if the guessed country is in the same region as the target.
   * Population: Shows if the target has higher/lower population, with proximity indicators (very_close, close, somewhat_close, far).
@@ -22,3 +22,8 @@
 * The game can be reset to start a new game.
 * The number of guesses made is tracked and returned with each guess response.
 * The game state can be retrieved at any time using the session ID.
+* The game logic instance is created with a list of countries and a maximum number of rounds.
+* The game state is updated after each guess, and the current state can be retrieved without revealing the answer.
+* Error handling includes cases for no countries available, game already complete, and game not started.
+* The compareValue function compares two values and returns feedback, including direction and proximity.
+* The calculateProximity function determines how close the guess is to the target value.

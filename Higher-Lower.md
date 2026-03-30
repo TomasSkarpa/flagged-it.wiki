@@ -19,3 +19,9 @@
 * Game state is resettable using the `Reset` method
 * Guess results include validity, correctness, and updated game state
 * API responses include session ID, comparison data, score, and high score
+* Game can be started with a specified category (population or area) and round count
+* Answers can be submitted with a session ID and a guess (higher or lower)
+* Game supports multiple categories, including population and area
+* Category labels and descriptions are provided for population and area
+* Values are formatted for display, with population and area values formatted differently
+* Game over condition is met when the specified number of rounds is reached or when there are no more countries available

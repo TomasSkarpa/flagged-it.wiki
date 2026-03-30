@@ -20,3 +20,7 @@
 * Game session data includes region, score, total rounds, and used countries
 * Server-side validation checks for game completion and correct answers
 * Error handling includes cases for no countries available, game completion, and invalid guesses
+* Game logic handles cases where countries are not available for a region
+* Server selects a random country for each round
+* Client-side locale is sent in API requests and defaults to English if not provided
+* Game session ID is generated on game start and used for subsequent API requests

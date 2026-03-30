@@ -31,3 +31,6 @@
 * The game uses a session-based system to manage game state.
 * The game can be started with a specified locale and round count.
 * The game can be controlled through API endpoints for starting, guessing, skipping, and getting the next round.
+* The game defaults to 5 rounds if no round count is specified.
+* The game defaults to the English locale if no locale is specified.
+* The game returns the current game state, including the current fact, tries left, score, and total rounds, after each guess or action.

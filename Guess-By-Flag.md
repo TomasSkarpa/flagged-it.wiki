@@ -18,3 +18,13 @@
 * Game state is reset when a new game is started
 * A new round is started after each guess, until the game is complete
 * The game checks for completion after each round and ends the game when the specified number of rounds is reached
+* Input methods include starting a new game, submitting answers, and getting the current score
+* Validation checks include ensuring the correct data format for API requests and handling errors
+* Special features include region filtering, locale support, and automatic country name translation
+* Error handling includes returning JSON responses with relevant error messages for invalid requests or game completion
+* The game uses a random number generator to select countries and shuffle options for each round
+* The `NewRound` function is used to start a new round, and the `MakeGuess` function is used to process a guess and return the result
+* The game uses a `State` struct to keep track of the current game state, including the current country, options, score, and total rounds played
+* The `Reset` function is used to reset the game state when a new game is started
+* The game uses a `GuessResult` struct to represent the result of a guess, including whether the guess was correct, the correct country, and the updated score and total rounds played
+* The game uses a `GameError` struct to represent errors that occur during the game, including errors for no countries available and game completion.
