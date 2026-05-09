@@ -34,3 +34,6 @@
 * The game defaults to 5 rounds if no round count is specified.
 * The game defaults to the English locale if no locale is specified.
 * The game returns the current game state, including the current fact, tries left, score, and total rounds, after each guess or action.
+* The game input method is through API endpoints, specifically `startFactsGame`, `submitGuess`, `skipRound`, and `nextRound`.
+* The game validates input data, including locale and round count, and returns errors for invalid input.
+* The game handles errors, including game completion, no countries available, no more facts available, and empty guesses.

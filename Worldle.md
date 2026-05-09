@@ -27,3 +27,6 @@
 * Error handling includes cases for no countries available, game already complete, and game not started.
 * The compareValue function compares two values and returns feedback, including direction and proximity.
 * The calculateProximity function determines how close the guess is to the target value.
+* The game uses a session-based system, where each session has a unique ID and is associated with a game logic instance.
+* The game logic instance maintains the game state, including the current country, guesses, and round count.
+* The game state is returned in the API response, including the session ID, guess count, and game completion status.
