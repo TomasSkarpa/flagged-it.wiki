@@ -7,6 +7,7 @@ This wiki documents the various game modes and features of flagged-it, a geograp
 ## Game Modes
 
 - [[Guess By Flag]] - Identify countries by their flags
+- [[Flag Color Quiz]] - Match hidden flag colors with sliders
 - [[Shape Game]] - Identify countries by their geographic shape
 - [[Capital City]] - Identify capital cities from countries
 - [[Higher Lower]] - Compare population or area between countries
