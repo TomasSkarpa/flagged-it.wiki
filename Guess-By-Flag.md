@@ -28,4 +28,10 @@
 * The game handles `ErrNoCountriesAvailable` and `ErrGameComplete` errors
 * The game supports setting a region using the `SetRegion` function
 * The game can be reset using the `Reset` function
-* The game uses a `GameError` struct to represent errors that occur during the game.
+* The game uses a `GameError` struct to represent errors that occur during the game
+* Game questions are generated based on the filtered countries and the current game session
+* Game answers are processed and the result is returned, including whether the answer was correct, the correct country, and the updated score and total rounds played
+* The game stores the current question ID and country CCA2 to prevent regeneration of the same question
+* The game uses a mutex to synchronize access to the game sessions map
+* The game loads countries and country facts data during initialization
+* The game seeds the random number generator with the current time during initialization

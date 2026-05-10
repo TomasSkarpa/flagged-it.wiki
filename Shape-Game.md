@@ -22,4 +22,9 @@
 * Game logic handles cases where countries are not available for a region
 * Server selects a random country for each round 
 * Client-side locale is sent in API requests and defaults to English if not provided 
-* Game session ID is generated on game start and used for subsequent API requests
+* Game session ID is generated on game start and used for subsequent API requests 
+* Game state is reset when a new region is selected 
+* Countries are filtered by region on game start 
+* Locale is used for translations on the client-side 
+* API requests require a valid session ID 
+* Game session data is not persisted across server restarts

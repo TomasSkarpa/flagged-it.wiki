@@ -37,3 +37,5 @@
 * The game input method is through API endpoints, specifically `startFactsGame`, `submitGuess`, `skipRound`, and `nextRound`.
 * The game validates input data, including locale and round count, and returns errors for invalid input.
 * The game handles errors, including game completion, no countries available, no more facts available, and empty guesses.
+* The game maintains a session ID to track the game state.
+* The game supports multiple API endpoints for different actions, including starting the game, submitting a guess, skipping a round, and getting the next round.
