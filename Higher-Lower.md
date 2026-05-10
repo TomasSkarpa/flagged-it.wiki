@@ -19,7 +19,7 @@
 * Answers can be submitted with a session ID and a guess (higher or lower).
 * The game supports multiple categories, including population and area.
 * Values are formatted for display, with population and area values formatted differently.
-* Locale support is included in the API for translations but not used in game logic.
+* Locale support is included in the API for translations.
 * The API supports starting a new game and submitting answers.
 * Session management is handled by the API, tracking progress and high score.
 * The game over condition is met when the specified number of rounds is reached or when there are no more countries available.
@@ -27,6 +27,3 @@
 * The `NewRound` function ensures that the next country is different from the current country.
 * The `MakeGuess` function validates the guess and updates the game state accordingly.
 * The `GetState` function returns the current game state.
-* The `StartGame` function initializes a new game session with the specified category and round count.
-* The `submitHigherLowerAnswer` function submits an answer for the current game session.
-* The game uses a session ID to track progress and high score for each game session.
