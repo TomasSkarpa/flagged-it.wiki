@@ -39,3 +39,6 @@
 * The game handles errors, including game completion, no countries available, no more facts available, and empty guesses.
 * The game maintains a session ID to track the game state.
 * The game supports multiple API endpoints for different actions, including starting the game, submitting a guess, skipping a round, and getting the next round.
+* The game supports starting a new game, submitting a guess, skipping a round, and getting the next round through API endpoints.
+* The game returns a `GuessResponse` object after each guess or action, containing information about the guess, the current game state, and any errors that occurred.
+* The game uses a `FactsGameSession` object to store the current game state, including the session ID, current fact, tries left, score, and total rounds.

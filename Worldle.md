@@ -30,3 +30,5 @@
 * The game uses a session-based system, where each session has a unique ID and is associated with a game logic instance.
 * The game logic instance maintains the game state, including the current country, guesses, and round count.
 * The game state is returned in the API response, including the session ID, guess count, and game completion status.
+* The game supports starting a new game, submitting a guess, and retrieving the game state through API endpoints.
+* The game also supports formatting numbers for display, such as population and area.

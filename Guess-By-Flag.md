@@ -36,3 +36,10 @@
 * The game supports submitting answers using the `SubmitAnswer` endpoint
 * The game supports starting a new game using the `StartGame` endpoint
 * The game supports getting the current question using the `GetQuestion` endpoint
+* Game session data is stored in memory and protected by a mutex to prevent concurrent access issues
+* API requests are validated to ensure correct data format and error handling is performed for invalid requests
+* Game logic is separated into the `Logic` struct and the `FlagGameHandler` struct to handle game state and API requests respectively
+* The game uses a `GameError` struct to represent game-specific errors
+* The game uses a `GameSession` struct to represent the current game session data
+* The game uses a `GameQuestion` struct to represent the current game question data
+* The game uses a `GameAnswer` struct to represent the result of a game answer
