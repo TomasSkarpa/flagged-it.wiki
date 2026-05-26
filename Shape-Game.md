@@ -1,4 +1,5 @@
 **Purpose:** Identify countries by their geographic shape/borders displayed on a map.
+
 **Rules & Behavior:**
 * The game consists of a maximum of n rounds, where n is specified during game initialization.
 * Each round displays a country's shape (GeoJSON) without labels.
@@ -22,7 +23,7 @@
 * The server selects a random country for each round.
 * The client-side locale is sent in API requests and defaults to English if not provided.
 * The game session ID is generated on game start and used for subsequent API requests.
-* The game state is reset when a new region is selected.
+* The game state is reset when a new region is selected or game is restarted.
 * Countries are filtered by region on game start.
 * The locale is used for translations on the client-side.
 * API requests require a valid session ID.
@@ -39,4 +40,3 @@
 * The game handles cases where no countries are available for a region.
 * The game returns an error if the game is already complete.
 * The game returns an error if the game has not started.
-* The game uses a mutex to synchronize access to the session data and cache.

@@ -27,3 +27,16 @@
 * The `NewRound` function ensures that the next country is different from the current country.
 * The `MakeGuess` function validates the guess and updates the game state accordingly.
 * The `GetState` function returns the current game state.
+* The game uses a server-side validation for guesses.
+* The game has a `HigherLowerSession` to manage the game state and progress.
+* The game has a `HigherLowerComparison` to compare two countries.
+* The game has a `HigherLowerItem` to represent a country with its value and other information.
+* The game has a `HigherLowerCategory` to represent the category of the game (population or area).
+* The game supports continents as a category, but it is not implemented in the current version.
+* The game has a `ContinentData` to hold continent comparison data.
+* The game has a `getContinentData` function to get continent comparison data.
+* The game has a `StartGame` function to start a new game.
+* The game has a `submitHigherLowerAnswer` function to submit an answer.
+* The game has a `formatValue` function to format values for display.
+* The game has a `getCategoryLabel` function to get the label of a category.
+* The game has a `getCategoryDescription` function to get the description of a category.
