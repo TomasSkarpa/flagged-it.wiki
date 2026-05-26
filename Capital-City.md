@@ -1,17 +1,18 @@
-**Purpose:** Identify capital cities when given a country name and flag.
+**Purpose:** Play a capital city guessing game where players identify capitals when given a country name.
 
 **Rules & Behavior:**
-
-- Game consists of 10 rounds
-- Each round shows a country's flag and asks for its capital city
-- Two difficulty modes: Regular (multiple choice with 4 capital options) and Intermediate (text input)
-- Only countries that have capital city data are included
-- Countries are never repeated within a single game session
-- Capital options are shuffled randomly each round
-- Score increases by 1 for each correct answer
-- Game ends after 10 rounds
-- Supports region filtering (World, Africa, Americas, Asia, Europe, Oceania)
-- In Intermediate mode, capital matching is case-insensitive and matches against all capital names if a country has multiple capitals
-- Country names and capital names are translated based on your selected locale
-- When language changes mid-game, the current question reloads with translated names
-- If not enough countries with capitals are available for the selected region, game cannot start
+* The game starts with a POST request to the API with region and locale.
+* The game consists of a series of questions, with the total number of questions implied to be 10, but this is not explicitly limited by the code.
+* Each question shows a country name and asks for its capital city, with multiple-choice options.
+* Only countries that have capital city data are included.
+* Countries are filtered by region, and if the region is not specified or is "World", all countries are considered.
+* Countries are never repeated within a single game session.
+* The game supports region filtering, with regions including the empty string or "World".
+* Country names and capital names are translated based on the selected locale.
+* When the locale changes mid-game, the current question reloads with translated names.
+* If not enough countries with capitals are available for the selected region, the game cannot start and returns an error.
+* The game keeps track of the player's score and total questions answered.
+* The player's answer is submitted to the API, which checks if the answer is correct and updates the score.
+* The game uses a session ID to keep track of the player's progress.
+* The API uses JSON to encode and decode data.
+* The game handles errors, such as invalid requests, method not allowed, and session not found, by returning error messages with corresponding HTTP status codes.

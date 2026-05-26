@@ -31,7 +31,6 @@
 * The game uses a session-based system to manage game state.
 * The game can be started with a specified locale and round count.
 * The game can be controlled through API endpoints for starting, guessing, skipping, and getting the next round.
-* The game defaults to 5 rounds if no round count is specified.
 * The game defaults to the English locale if no locale is specified.
 * The game returns the current game state, including the current fact, tries left, score, and total rounds, after each guess or action.
 * The game input method is through API endpoints, specifically `startFactsGame`, `submitGuess`, `skipRound`, and `nextRound`.
@@ -39,6 +38,7 @@
 * The game handles errors, including game completion, no countries available, no more facts available, and empty guesses.
 * The game maintains a session ID to track the game state.
 * The game supports multiple API endpoints for different actions, including starting the game, submitting a guess, skipping a round, and getting the next round.
-* The game supports starting a new game, submitting a guess, skipping a round, and getting the next round through API endpoints.
 * The game returns a `GuessResponse` object after each guess or action, containing information about the guess, the current game state, and any errors that occurred.
 * The game uses a `FactsGameSession` object to store the current game state, including the session ID, current fact, tries left, score, and total rounds.
+* The game filters countries by region if specified during game start.
+* The game generates a new question for each round, or regenerates the same question if the round has not changed.

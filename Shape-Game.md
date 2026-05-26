@@ -4,7 +4,7 @@
 * The game consists of a maximum of n rounds, where n is specified during game initialization.
 * Each round displays a country's shape (GeoJSON) without labels.
 * The player guesses the country name via text input.
-* The server validates guesses by matching against country names.
+* The server validates guesses by matching against country CCA2 codes.
 * Countries are randomly selected from an available pool based on the region and geo data availability.
 * The score increases by 1 for each correct answer.
 * The game ends after n rounds.
@@ -28,7 +28,7 @@
 * The locale is used for translations on the client-side.
 * API requests require a valid session ID.
 * Game session data is not persisted across server restarts.
-* Game input is validated to ensure it matches a country name.
+* Game input is validated to ensure it matches a country CCA2 code.
 * Game scoring is based on correct country identification.
 * Game completion is determined by the number of rounds played.
 * Game questions are generated based on the selected region and available countries.

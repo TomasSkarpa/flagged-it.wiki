@@ -27,3 +27,5 @@
 * The game supports multiple locales, with country names translated accordingly.
 * The game does not have region filtering or difficulty modes.
 * The game uses a client-side hangman game logic class, which mirrors the server-side logic.
+* The game uses a server-side validation for guesses, checking if the letter is in the word and if it was already guessed.
+* The game returns a `GuessResult` object with information about the guess, including whether the guess is valid, if the letter is in the word, and the updated game state.
