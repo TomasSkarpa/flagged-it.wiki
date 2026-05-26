@@ -25,3 +25,6 @@
 * The game over condition is met when the specified number of rounds is reached or when there are no more countries available.
 * The game uses a random selection of countries for each round.
 * The game validates the guess and updates the game state accordingly on the server-side.
+* A session ID is generated for each game and used to track progress.
+* The game supports continent-based comparisons, in addition to population and area.
+* The API handles invalid requests and returns error messages accordingly.

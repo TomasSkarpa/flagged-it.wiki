@@ -8,3 +8,4 @@
 - [[Hangman]]
 - [[Worldle]]
 - [[Facts]]
+- [[Flag Color]]

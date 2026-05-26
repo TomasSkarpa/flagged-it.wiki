@@ -42,3 +42,6 @@
 * The game uses a `FactsGameSession` object to store the current game state, including the session ID, current fact, tries left, score, and total rounds.
 * The game filters countries by region if specified during game start.
 * The game generates a new question for each round, or regenerates the same question if the round has not changed.
+* The game uses a random seed to ensure random fact selection.
+* The game stores the correct country for each question in the session.
+* The game updates the session locale if a new locale is provided during the game.
